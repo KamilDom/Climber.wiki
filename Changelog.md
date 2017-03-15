@@ -1,6 +1,1 @@
-| Data rozpoczęcia        | Data zakończenia        | Opis           |
-|---|---|---|
-| 28.02.2017 | 16.03.2017      | Rozpoczęcie prac koncepcyjnych |
-| 16.03.2017 | 31.03.2017     | ---      |
-| 31.03.2017 | 27.04.2017 | ---      |
-| 27.04.2017 | 24.05.2017 | ---      |
+Soon
