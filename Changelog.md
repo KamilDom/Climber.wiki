@@ -11,7 +11,7 @@
 * Poprawa błędu z niepoprawnym wykrywaniem ruchu
 
 # v0.3
-* -
+* Poprawki w działaniu gry
 # v0.4 
 * Całkowicie działające menu
 * Dodanie highscore
