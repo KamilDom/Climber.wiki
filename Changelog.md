@@ -16,3 +16,4 @@
 * Całkowicie działające menu
 * Dodanie highscore
 * Optymalizacja dla telefonów o różnych rozdzielczościach ekranu
+* Uporządkowanie kodu
