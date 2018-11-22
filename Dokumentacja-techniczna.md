@@ -3,5 +3,5 @@
 - [Android Studio](https://developer.android.com/studio/index.html) - główne IDE
 - Paint.NET - darmowy program do obróbki grafiki
 # 2. Diagram klas
-![](http://i.imgur.com/ItlMf0y.png)
+![](https://cdn.blacklapel.com/products/black-custom-pants-swatch-small.jpg)
 
